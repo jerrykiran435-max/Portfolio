@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Jerry GuruKiran — Full Stack Developer, AWS Cloud Enthusiast & CSE Student. Building scalable applications with Python, Java, Flask & AWS." />
+  <meta name="keywords"
+    content="Jerry GuruKiran, Software Developer, Full Stack Developer, AWS Cloud, Python, Portfolio" />
+  <meta name="author" content="Jerry GuruKiran" />
+  <meta property="og:title" content="Jerry GuruKiran — Full Stack Developer & Cloud Enthusiast" />
+  <meta property="og:description" content="Full Stack Developer portfolio — Python, AWS, Flask, Data Science" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <title>Jerry GuruKiran — Full Stack Developer & Cloud Enthusiast</title>
+</head>
+
+<body>
+
+  <!-- Noise -->
+  <div class="noise"></div>
+
+  <!-- Frame/HUD -->
+  <div class="frame-screen">
+    <svg class="corner-mark tl" width="5" height="5" viewBox="0 0 5 5">
+      <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+    </svg>
+    <svg class="corner-mark tr" width="5" height="5" viewBox="0 0 5 5">
+      <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+    </svg>
+    <svg class="corner-mark bl" width="5" height="5" viewBox="0 0 5 5">
+      <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+    </svg>
+    <svg class="corner-mark br" width="5" height="5" viewBox="0 0 5 5">
+      <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+    </svg>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div class="progress-bar">
+    <div class="progress-line">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+    <div class="progress-dots">
+      <div class="progress-dot"></div>
+      <div class="progress-dot"></div>
+      <div class="progress-dot"></div>
+      <div class="progress-dot"></div>
+      <div class="progress-dot"></div>
+    </div>
+  </div>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <svg width="28" height="20" viewBox="0 0 28 20" fill="none" xmlns="http://www.w3.org/2000/svg"
+        class="preloader-icon">
+        <path d="M8 4V20L0 16V0L8 4ZM18 4V20L10 16V0L18 4ZM28 4V20L20 16V0L28 4Z" fill="white" />
+      </svg>
+      <div class="load-line">
+        <div class="load-fill" id="loadFill"></div>
+      </div>
+      <span class="load-percent" id="loadPercent">0%</span>
+    </div>
+  </div>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+    <nav class="nav">
+      <a href="#hero" class="nav-brand">JERRY GURUKIRAN</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link" data-section="about">about</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">works</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">skills</a></li>
+        <li><a href="#credentials" class="nav-link" data-section="credentials">credentials</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">contact</a></li>
+        <li><a href="https://github.com/jerrykiran435-max" class="nav-link" target="_blank"
+            rel="noopener noreferrer">github <svg width="4" height="4" viewBox="0 0 4 4" fill="none">
+              <path d="M4 0H0L4 4V0Z" fill="white" />
+            </svg></a></li>
+        <li><a href="https://www.linkedin.com/in/kiranjerry" class="nav-link" target="_blank"
+            rel="noopener noreferrer">linkedin <svg width="4" height="4" viewBox="0 0 4 4" fill="none">
+              <path d="M4 0H0L4 4V0Z" fill="white" />
+            </svg></a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#projects" class="mobile-link">Works</a>
+    <a href="#skills" class="mobile-link">Skills</a>
+    <a href="#credentials" class="mobile-link">Credentials</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+    <a href="https://github.com/jerrykiran435-max" class="mobile-link" target="_blank" rel="noopener noreferrer">GitHub
+      ↗</a>
+    <a href="https://www.linkedin.com/in/kiranjerry" class="mobile-link" target="_blank"
+      rel="noopener noreferrer">LinkedIn ↗</a>
+  </div>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero" class="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <svg width="28" height="20" viewBox="0 0 28 20" fill="none" xmlns="http://www.w3.org/2000/svg"
+          class="hero-logo-icon">
+          <path d="M8 4V20L0 16V0L8 4ZM18 4V20L10 16V0L18 4ZM28 4V20L20 16V0L28 4Z" fill="white" />
+        </svg>
+
+        <h1 class="hero-heading">
+          <b>Full Stack</b> × <b>Cloud</b> for scalable, data-driven applications
+        </h1>
+
+        <p class="hero-sub">I build web applications, cloud solutions, and data pipelines as a Computer Science
+          Engineering student passionate about creating software that matters.</p>
+
+        <div class="hero-btns">
+          <a href="#contact" class="btn">
+            <svg class="cm tl" width="5" height="5" viewBox="0 0 5 5">
+              <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+            </svg>
+            <svg class="cm tr" width="5" height="5" viewBox="0 0 5 5">
+              <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+            </svg>
+            <svg class="cm bl" width="5" height="5" viewBox="0 0 5 5">
+              <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+            </svg>
+            <svg class="cm br" width="5" height="5" viewBox="0 0 5 5">
+              <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+            </svg>
+            <span>GET IN TOUCH</span>
+          </a>
+          <a href="#" class="btn secondary" onclick="alert('Resume download will be configured.'); return false;">
+            <svg class="cm tl" width="5" height="5" viewBox="0 0 5 5">
+              <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+            </svg>
+            <svg class="cm tr" width="5" height="5" viewBox="0 0 5 5">
+              <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+            </svg>
+            <svg class="cm bl" width="5" height="5" viewBox="0 0 5 5">
+              <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+            </svg>
+            <svg class="cm br" width="5" height="5" viewBox="0 0 5 5">
+              <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+            </svg>
+            <span>RESUME</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-down">
+      <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+        <rect x="5" y="3.5" width="10" height="15" rx="3.5" stroke="white" />
+        <rect x="9.5" y="6" width="1" height="4" rx="0.5" fill="white" />
+      </svg>
+      <span>Scroll down</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT / SPECIALIZATION ========== -->
+  <section id="about" class="section">
+    <div class="container">
+      <ul class="tags reveal">
+        <li>FULL STACK</li>
+        <li>AWS CLOUD</li>
+        <li>DATA SCIENCE</li>
+        <li>WEB DEVELOPMENT</li>
+        <li>PYTHON</li>
+      </ul>
+
+      <h2 class="section-heading reveal">
+        <b>I specialize in</b> building scalable web applications,
+        cloud infrastructure, and data-driven solutions
+        for real-world <b>Engineering problems</b>
+      </h2>
+
+      <p class="section-bio reveal">I recently graduated with a B.Tech in Computer Science and Engineering from Rajeev
+        Gandhi Memorial College of Engineering and Technology with a CGPA of 7.78. I am actively seeking full-time
+        opportunities in Software Development, Cloud Engineering, and Data Science. I have hands-on experience in
+        Python, Java, Flask, AWS, and deep learning frameworks, with a strong interest in building scalable and
+        impactful technology solutions.</p>
+
+      <div class="hero-btns reveal" style="margin-top: 2rem;">
+        <a href="#contact" class="btn">
+          <svg class="cm tl" width="5" height="5" viewBox="0 0 5 5">
+            <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+          </svg>
+          <svg class="cm tr" width="5" height="5" viewBox="0 0 5 5">
+            <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+          </svg>
+          <svg class="cm bl" width="5" height="5" viewBox="0 0 5 5">
+            <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+          </svg>
+          <svg class="cm br" width="5" height="5" viewBox="0 0 5 5">
+            <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+          </svg>
+          <span>GET IN TOUCH</span>
+        </a>
+        <a href="#" class="btn secondary" onclick="alert('Resume download will be configured.'); return false;">
+          <svg class="cm tl" width="5" height="5" viewBox="0 0 5 5">
+            <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+          </svg>
+          <svg class="cm tr" width="5" height="5" viewBox="0 0 5 5">
+            <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+          </svg>
+          <svg class="cm bl" width="5" height="5" viewBox="0 0 5 5">
+            <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+          </svg>
+          <svg class="cm br" width="5" height="5" viewBox="0 0 5 5">
+            <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+          </svg>
+          <span>RESUME</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS / CASES ========== -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-title-group reveal">
+        <h2 class="section-heading">
+          <b>Selected project works</b><br />
+          Built with real-world <b>engineering focus</b>
+        </h2>
+      </div>
+
+      <ul class="tags reveal">
+        <li>Academic projects, personal builds, open-source...</li>
+      </ul>
+
+      <div class="cases-grid">
+        <div class="case-card reveal">
+
+          <div class="case-info">
+            <h3 class="case-title">Small Vehicle Detection in Aerial Traffic Imagery</h3>
+            <p class="case-desc">Developed a vehicle detection system using YOLO deep learning models. Built a Flask web
+              application for real-time detection from drone imagery with optimized accuracy and precision.</p>
+            <div class="case-tags">
+              <span>Python</span><span>Flask</span><span>YOLO</span><span>OpenCV</span><span>Deep Learning</span>
+            </div>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="case-link">
+              <svg class="cm tl" width="5" height="5" viewBox="0 0 5 5">
+                <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+              </svg>
+              <svg class="cm tr" width="5" height="5" viewBox="0 0 5 5">
+                <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+              </svg>
+              <svg class="cm bl" width="5" height="5" viewBox="0 0 5 5">
+                <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+              </svg>
+              <svg class="cm br" width="5" height="5" viewBox="0 0 5 5">
+                <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+              </svg>
+              <span>View project</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="case-card reveal">
+
+          <div class="case-info">
+            <h3 class="case-title">Voice-Enabled E-Commerce Website</h3>
+            <p class="case-desc">Built a voice-enabled e-commerce platform with Web Speech API integration, SQLite
+              database management, and responsive design with full backend integration via Flask.</p>
+            <div class="case-tags">
+              <span>Flask</span><span>HTML/CSS</span><span>JavaScript</span><span>SQLite</span><span>Web Speech
+                API</span>
+            </div>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="case-link">
+              <svg class="cm tl" width="5" height="5" viewBox="0 0 5 5">
+                <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+              </svg>
+              <svg class="cm tr" width="5" height="5" viewBox="0 0 5 5">
+                <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+              </svg>
+              <svg class="cm bl" width="5" height="5" viewBox="0 0 5 5">
+                <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+              </svg>
+              <svg class="cm br" width="5" height="5" viewBox="0 0 5 5">
+                <path d="M3 2H5V3H3V5H2V3H0V2H2V0H3V2Z" fill="#D9D9D9" />
+              </svg>
+              <span>View project</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-heading reveal"><b>Technical skills</b></h2>
+
+      <div class="skills-row reveal">
+        <div class="skill-group">
+          <h3 class="skill-group-title">Languages</h3>
+          <ul class="skill-list">
+            <li class="skill-item">Python</li>
+            <li class="skill-item">Java</li>
+            <li class="skill-item">C</li>
+            <li class="skill-item">SQL</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title">Frontend</h3>
+          <ul class="skill-list">
+            <li class="skill-item">HTML5</li>
+            <li class="skill-item">CSS3</li>
+            <li class="skill-item">JavaScript</li>
+            <li class="skill-item">Responsive Design</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title">Backend</h3>
+          <ul class="skill-list">
+            <li class="skill-item">Flask</li>
+            <li class="skill-item">REST APIs</li>
+            <li class="skill-item">SQLite</li>
+            <li class="skill-item">Oracle SQL</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title">Cloud & DevOps</h3>
+          <ul class="skill-list">
+            <li class="skill-item">AWS EC2</li>
+            <li class="skill-item">VPC</li>
+            <li class="skill-item">Route 53</li>
+            <li class="skill-item">RDS</li>
+            <li class="skill-item">EFS</li>
+            <li class="skill-item">Git & GitHub</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title">Data Science</h3>
+          <ul class="skill-list">
+            <li class="skill-item">YOLO / OpenCV</li>
+            <li class="skill-item">Deep Learning</li>
+            <li class="skill-item">Data Analysis</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CREDENTIALS ========== -->
+  <section id="credentials" class="section">
+    <div class="container">
+      <h2 class="section-heading reveal"><b>Credentials & achievements</b></h2>
+
+      <div class="cred-list">
+        <div class="cred-row reveal">
+          <span class="cred-num">01</span>
+          <div class="cred-content">
+            <h3 class="cred-title">AWS Cloud Practitioner</h3>
+            <p class="cred-sub">Amazon Web Services</p>
+          </div>
+          <span class="cred-type">Cert</span>
+        </div>
+        <div class="cred-row reveal">
+          <span class="cred-num">02</span>
+          <div class="cred-content">
+            <h3 class="cred-title">Data Science Certification Program</h3>
+            <p class="cred-sub">Grow Tech · Dr. Reddy's Foundation</p>
+          </div>
+          <span class="cred-type">Cert</span>
+        </div>
+        <div class="cred-row reveal">
+          <span class="cred-num">03</span>
+          <div class="cred-content">
+            <h3 class="cred-title">NPTEL — Soft Skills & IoT</h3>
+            <p class="cred-sub">National Programme on Technology Enhanced Learning</p>
+          </div>
+          <span class="cred-type">Cert</span>
+        </div>
+        <div class="cred-row reveal">
+          <span class="cred-num">04</span>
+          <div class="cred-content">
+            <h3 class="cred-title">Inter-College Football Champion</h3>
+            <p class="cred-sub">Secured first place representing the college team</p>
+          </div>
+          <span class="cred-type">Award</span>
+        </div>
+        <div class="cred-row reveal">
+          <span class="cred-num">05</span>
+          <div class="cred-content">
+            <h3 class="cred-title">Coding Competitions & Poster Presentations</h3>
+            <p class="cred-sub">Participated in inter-college coding contests and poster events</p>
+          </div>
+          <span class="cred-type">Activity</span>
+        </div>
+        <div class="cred-row reveal">
+          <span class="cred-num">06</span>
+          <div class="cred-content">
+            <h3 class="cred-title">Technical Workshops & Seminars</h3>
+            <p class="cred-sub">Attended workshops on emerging technologies</p>
+          </div>
+          <span class="cred-type">Activity</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="contact-heading reveal">Let's build<br />something great</h2>
+      <p class="contact-sub reveal">Available for campus placements, internships, and freelance collaborations.</p>
+
+      <div class="contact-grid">
+        <a href="mailto:jerrykiran435@gmail.com" class="contact-row reveal">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">jerrykiran435@gmail.com</span>
+          <span class="contact-arrow">→</span>
+        </a>
+        <a href="https://github.com/jerrykiran435-max" target="_blank" rel="noopener noreferrer"
+          class="contact-row reveal">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">github.com/KiranJerry</span>
+          <span class="contact-arrow">→</span>
+        </a>
+        <a href="https://www.linkedin.com/in/kiranjerry" target="_blank" rel="noopener noreferrer"
+          class="contact-row reveal">
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">linkedin.com/in/KiranJerry</span>
+          <span class="contact-arrow">→</span>
+        </a>
+        <a href="tel:+91XXXXXXXXXX" class="contact-row reveal">
+          <span class="contact-label">Phone</span>
+          <span class="contact-value">+91 6302730054</span>
+          <span class="contact-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer-bar">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <span>© <span id="year"></span> Jerry GuruKiran</span>
+        </div>
+        <div class="footer-debug">
+          <span>Scroll: <span id="debugScroll">0</span>px</span>
+          <span>Time: <span id="debugTime">0.0s</span></span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="footer-wordmark">
+    <div class="container">JERRY GURUKIRAN</div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
